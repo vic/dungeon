@@ -52,7 +52,7 @@ in
   scopes.delivered =
     sch: host: args: hostPols:
     (gs.eval { } (attributes sch host) {
-      nodes.${host.name} = { id = host.name; type = "scope"; parent = null; decls = { ctx = args; pols = hostPols; }; };
+      nodes.${host.name} = { id = host.name; kind = "scope"; parent = null; decls = { ctx = args; pols = hostPols; }; };
       kinds = gs.mkKinds [ scopeKind ];
       nodeOrder = [ host.name ];
     }).get host.name "delivered";
