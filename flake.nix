@@ -1,6 +1,5 @@
 {
-  inputs.gen.url = "github:sini/gen/bcbc5ca579614643fa3433034fd0248b0d551f65";
-  inputs.gen.inputs.nixpkgs.follows = "";
+  inputs.gen.url = "github:sini/gen/ee8a64b336863083f2c90436c93b76433cadde1e";
   outputs = inputs: let
     # non-flake callers (with-inputs/npins) have no gen source: fetch the locked rev.
     locked = (builtins.fromJSON (builtins.readFile ./flake.lock)).nodes.gen.locked;
